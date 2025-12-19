@@ -1,0 +1,9 @@
+streamlit
+pymongo
+langchain
+langchain-community
+langchain-ollama
+langchain-mongodb
+pypdf
+certifi
+dnspython
